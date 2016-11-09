@@ -1,1 +1,1 @@
-The footer2
+The footer
